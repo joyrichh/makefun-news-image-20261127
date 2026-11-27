@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-27",
+  "day": "Friday",
+  "stories": [
+    {
+      "tag": "PAKISTAN",
+      "headline": "Pakistan, Saudi Arabia and Turkey open Mecca alliance talks",
+      "summary": "Foreign ministers of Saudi Arabia and Turkey arrive in Islamabad for two days of talks, on Friday and Saturday, on the three countries' mutual defence agreement.",
+      "color": "#15803D"
+    },
+    {
+      "tag": "POLAND",
+      "headline": "Poland to sign Palantir AI deal for military decisions",
+      "summary": "Poland's defence ministry signs an agreement with Palantir on Friday to buy software that uses AI to support military decision-making, the ministry said on Thursday.",
+      "color": "#1D4ED8"
+    },
+    {
+      "tag": "NEW ZEALAND",
+      "headline": "New Zealand's final vote count due, majority on a knife-edge",
+      "summary": "The official count is due later on Friday and is expected to confirm whether the centre-right government can hold on to its razor-slim majority.",
+      "color": "#0F766E"
+    },
+    {
+      "tag": "JAPAN",
+      "headline": "Japan's JERA in talks with Anthropic and Meta on data centres",
+      "summary": "Japan's largest power generator has entered talks with Anthropic, Meta and other US tech giants to build data centres near power plants in the Tokyo area, Nikkei reported on Friday.",
+      "color": "#7C3AED"
+    },
+    {
+      "tag": "FRANCE",
+      "headline": "Macron slams Le Pen 'arrogance' for acting as if already in charge",
+      "summary": "President Emmanuel Macron accused Marine Le Pen of arrogance for behaving as if she were already in charge, AFP reported.",
+      "color": "#B42318"
+    },
+    {
+      "tag": "UK",
+      "headline": "Man convicted of attempted murder of 14 on London train",
+      "summary": "A court found a man guilty of the attempted murders of 14 people, including 10 on a London-bound train, after a knife attack, AP reported.",
+      "color": "#B45309"
+    }
+  ],
+  "also_today": [
+    "Blast at Bangkok refinery injures nine; Bangchak shuts all units.",
+    "Russia hits two grain ships near Odesa, Ukraine says.",
+    "Guinea-Bissau delays elections to 2028, extending military rule."
+  ],
+  "sources": ["Reuters", "AP", "AFP", "CNN"],
+  "note": "Real world news of 27 November 2026, verified 27 Nov 2026 against Reuters, AP, AFP and CNN reporting."
+}
